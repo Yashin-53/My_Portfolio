@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import Tilt from "react-parallax-tilt";
-import profileImage from "../../assets/my_profile.jpeg";
+import profileImage from "../../assets/My_Photo2_m.png";
 
 const roles = ["Fullstack Developer", "UI/UX Designer", "DSA Enthusiast"];
 
