@@ -63,7 +63,7 @@ const Education = () => {
               </div>
 
               <p className="mt-4 text-gray-400 font-bold">
-                Grade: {edu.grade}  (Up to Semester V)
+                Grade: {edu.grade}  (Up to Semester VI)
               </p>
 
               <p className="mt-4 text-gray-400 leading-7">

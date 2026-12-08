@@ -59,6 +59,7 @@ import removebgLogo from './assets/work_logo/remove_bg.png';
 import Skillbridge from './assets/work_logo/Skillbridge.png';
 import Truestay from './assets/work_logo/Truestay.png';
 import Meetsync from './assets/work_logo/Meetsync.png';
+import TnsOmniventure from './assets/work_logo/TnsOmniventure.png';
 
 
 export const SkillsInfo = [
@@ -185,7 +186,7 @@ export const SkillsInfo = [
       school: "Chhatrapati Shahu Ji Maharaj University, Kanpur",
       website: "https://csjmu.ac.in",
       date: "2023 - Present",
-      grade: "8.12 CPI",
+      grade: "8.06 CPI",
       desc: "Currently pursuing a B.Tech in Information Technology with a strong foundation in Data Structures & Algorithms, OOP, DBMS, Computer Networks, Operating Systems, and Compiler Design. Passionate about full-stack development and building scalable MERN applications.",
       degree: "Bachelor of Technology (B.Tech) - Information Technology",
     },
@@ -219,8 +220,30 @@ export const SkillsInfo = [
   ];
   
   export const projects = [
-   {
+    
+    {
       id: 0,
+      title: "TNS OMNIVENTURE - Real Estate Platform",
+      description:
+        "A full-stack real estate platform built with React.js, Node.js, Express.js, and MongoDB, enabling buyers to explore properties and sellers to manage listings. Developed using MVC architecture with JWT authentication, role-based authorization, property CRUD operations, advanced search, filtering, sorting, review management, and an admin dashboard. Integrated Cloudinary for optimized media uploads and implemented property view analytics with 24-hour visitor deduplication. Deployed on Hostinger with a custom domain, serving 20+ active users.",
+      image: TnsOmniventure,
+      tags: [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Tailwind CSS",
+        "MVC",
+        "JWT",
+        "Cloudinary",
+        "REST API",
+        "Hostinger"
+      ],
+      github: "https://github.com/Yashin-53/TNS-OMNIVENTURE-Pvt-Ltd",
+      webapp: "https://tnsomniventure.com/",
+    },
+   {
+      id: 1,
       title: "SkillBridge - NGO & Volunteer Collaboration Platform",
       description:
         "A full-stack MERN web application that connects NGOs with volunteers through a centralized platform. NGOs can create and manage volunteering opportunities, while volunteers can browse, filter, and apply for events. Implemented secure JWT authentication, role-based authorization, RESTful APIs, and real-time messaging using Socket.IO to provide a seamless collaboration experience.",
@@ -241,7 +264,7 @@ export const SkillsInfo = [
       webapp: "https://skillbridge-application.netlify.app/login",
     },
     {
-      id: 1,
+      id: 2,
       title: "MeetSync - Real-Time Video Meeting Platform",
       description:
         "A full-stack video conferencing application built with React, Node.js, WebRTC, and Socket.IO. Users can securely create and join meeting rooms, communicate through low-latency audio/video calls, exchange live chat messages, share screens, and access meeting history. Built with responsive UI, authentication, and real-time communication features.",
@@ -259,27 +282,6 @@ export const SkillsInfo = [
       ],
       github: "https://github.com/Yashin-53/MeetSync-online-meeting-app",
       webapp: "https://meetsync-online-meeting-app-1.onrender.com/",
-    },
-    {
-      id: 2,
-      title: "TrueStay - House Listing Platform",
-      description:
-        "A full-stack house listing platform built with Node.js, Express.js, MongoDB, and EJS, allowing users to explore detailed property listings and hosts to securely create, update, and manage their own listings. Developed using the MVC architecture with authentication, authorization, full CRUD operations, review management, and Mapbox integration for interactive location visualization, ensuring a scalable and user-friendly experience.",
-      image: Truestay,
-      tags: [
-        "Node.js",
-        "Express.js",
-        "MongoDB",
-        "EJS",
-        "MVC",
-        "Mapbox API",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "REST API"
-      ],
-      github: "https://github.com/Yashin-53/TrueStay-app",
-      webapp: "https://truestay-app.onrender.com/listings",
     },
     // {
     //   id: 3,
